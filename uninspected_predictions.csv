@@ -1,0 +1,7 @@
+recording_id,predicted_label,probability
+LV-0006,normal,0.9767
+LV-0008,misalignment,1.0
+LV-0052,normal,0.8267
+LV-0058,normal,0.9967
+LV-0104,normal,1.0
+LV-0180,bearing_wear,0.9833
